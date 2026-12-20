@@ -1,6 +1,17 @@
 beam - play a local audio file on the Sonos Beam
 ===============================================
 
+From Spencer
+------------
+
+The Sonos Beam isn't able to play anything arbitrarily, I would really have loved to use it as a speaker for my computer
+without having to plug it in, but nooo, it's so useless. You have to upgrade to the Sonos Arc Ultra.
+
+We have some consolation that https://github.com/SoCo/SoCo figured out how to control Sonos speakers, so we're using that.
+We can at least send local audio files over the network. This is still an audio-only use case, as real-time audio over the network
+seems to have poor latency. That'll be something we can try to work on over time.
+
+
 Usage
 -----
     beam <file> [--ip IP] [--volume N] [--config PATH]

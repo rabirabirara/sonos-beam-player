@@ -51,3 +51,16 @@ Setup
 To run "beam" from anywhere, add this folder to your PATH
 (System Properties > Environment Variables, or a user PATH edit).
 Otherwise run beam.cmd directly from this folder.
+
+TODO
+----
+- [ ] Tray icon: show Beam state (playing/paused/volume) in the system tray,
+      with pause/play and stop actions.
+- [ ] Queue management: add files to the queue and clear it, so
+      next/prev work with more than one track.
+- [ ] Play a directory of files as a playlist.
+- [ ] Detach mode: keep the HTTP server alive after the terminal closes.
+- [ ] Revisit live system-audio streaming with lower buffering.
+- [ ] Spotify support: play tracks/albums/playlists by link or ID
+      (x-sonos-spotify URIs); search by name via the Spotify Web API.
+- [ ] YouTube support: fetch audio (e.g. yt-dlp) and play it on the Beam.
